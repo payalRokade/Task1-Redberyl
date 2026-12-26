@@ -12,5 +12,5 @@ The application displays tickets with filtering and pagination functionality.
 
 ## Output Screenshot
 
-![Ticket Router Output](./screenshots/ticket-output.png)
+![Ticket Router Output](./src/Screenshot/ticket-output.png)
 
