@@ -14,6 +14,7 @@ The application displays tickets with filtering and pagination functionality.
 
 ![Ticket Router Output](./src/Screenshot/ticket-output.png)
 
-<img width="1920" height="1080" alt="ticket-output png" src="https://github.com/user-attachments/assets/4d077482-b9b5-4220-9766-4423138a19ff" />
+<img width="1920" height="1010" alt="ticket-output png" src="https://github.com/user-attachments/assets/d4e5f873-a92a-41fb-833f-c5d58cc9bf14" />
+
 
 
