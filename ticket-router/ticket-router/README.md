@@ -5,3 +5,12 @@
     npm test
 
 Routes are defined in `src/App.jsx`: `/ticket` (list) and `/ticket/:id` (detail).
+
+## Project Output
+
+The application displays tickets with filtering and pagination functionality.
+
+## Output Screenshot
+
+![Ticket Router Output](./screenshots/ticket-output.png)
+
